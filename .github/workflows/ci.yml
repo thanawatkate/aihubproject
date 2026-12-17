@@ -1,8 +1,8 @@
 name: CI
+# Manual only: CI runs locally with `npm run ci:local` (see CLAUDE.md).
+# Do not add push, pull_request or schedule triggers.
 on:
-  push:
-    branches: [main]
-  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:

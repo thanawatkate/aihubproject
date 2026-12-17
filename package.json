@@ -12,7 +12,8 @@
     "migrate": "tsx src/scripts/migrate.ts",
     "migrate:prod": "node dist/migrate.js",
     "typecheck": "tsc --noEmit",
-    "test": "node scripts/run-tests.mjs"
+    "test": "node scripts/run-tests.mjs",
+    "ci:local": "git -c \"alias.ci-local=!bash scripts/ci-local.sh\" ci-local"
   },
   "dependencies": {
     "@fastify/cors": "^9.0.1",
